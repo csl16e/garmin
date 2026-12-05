@@ -7790,38 +7790,56 @@
     },
     {
       "date": "2026-11-29",
-      "stats_error": "Expecting value: line 1 column 1 (char 0)",
-      "sleep_error": "Expecting value: line 1 column 1 (char 0)"
+      "stats_error": "Error in request: 403 Client Error: Forbidden for url: https://connectapi.garmin.com/usersummary-service/usersummary/daily/None?calendarDate=2026-11-29",
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "hrv_nightly_avg": null,
+      "training_readiness": 67
     },
     {
       "date": "2026-11-30",
-      "stats_error": "Expecting value: line 1 column 1 (char 0)",
-      "sleep_error": "Expecting value: line 1 column 1 (char 0)"
+      "stats_error": "Error in request: 403 Client Error: Forbidden for url: https://connectapi.garmin.com/usersummary-service/usersummary/daily/None?calendarDate=2026-11-30",
+      "sleep_seconds": 32100,
+      "sleep_score": 79,
+      "hrv_nightly_avg": null,
+      "training_readiness": 79
     },
     {
       "date": "2026-12-01",
-      "stats_error": "Expecting value: line 1 column 1 (char 0)",
-      "sleep_error": "Expecting value: line 1 column 1 (char 0)"
+      "stats_error": "Error in request: 403 Client Error: Forbidden for url: https://connectapi.garmin.com/usersummary-service/usersummary/daily/None?calendarDate=2026-12-01",
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "hrv_nightly_avg": null,
+      "training_readiness": 71
     },
     {
       "date": "2026-12-02",
-      "stats_error": "Expecting value: line 1 column 1 (char 0)",
-      "sleep_error": "Expecting value: line 1 column 1 (char 0)"
+      "stats_error": "Error in request: 403 Client Error: Forbidden for url: https://connectapi.garmin.com/usersummary-service/usersummary/daily/None?calendarDate=2026-12-02",
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "hrv_nightly_avg": null,
+      "training_readiness": 89
     },
     {
       "date": "2026-12-03",
-      "stats_error": "Expecting value: line 1 column 1 (char 0)",
-      "sleep_error": "Expecting value: line 1 column 1 (char 0)"
+      "stats_error": "Error in request: 403 Client Error: Forbidden for url: https://connectapi.garmin.com/usersummary-service/usersummary/daily/None?calendarDate=2026-12-03",
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "hrv_nightly_avg": null
     },
     {
       "date": "2026-12-04",
-      "stats_error": "Expecting value: line 1 column 1 (char 0)",
-      "sleep_error": "Expecting value: line 1 column 1 (char 0)"
+      "stats_error": "Error in request: 403 Client Error: Forbidden for url: https://connectapi.garmin.com/usersummary-service/usersummary/daily/None?calendarDate=2026-12-04",
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "hrv_nightly_avg": null
     },
     {
       "date": "2026-12-05",
-      "stats_error": "Expecting value: line 1 column 1 (char 0)",
-      "sleep_error": "Expecting value: line 1 column 1 (char 0)"
+      "stats_error": "Error in request: 403 Client Error: Forbidden for url: https://connectapi.garmin.com/usersummary-service/usersummary/daily/None?calendarDate=2026-12-05",
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "hrv_nightly_avg": null
     }
   ],
   "activities": [
@@ -232528,6 +232546,826 @@
         [
           30.01271003857255,
           -90.12465390376747
+        ]
+      ]
+    },
+    {
+      "activityId": 25261844966,
+      "activityName": "Jefferson Parish Running",
+      "startTimeLocal": "2026-12-01 15:51:58",
+      "startTimeGMT": "2026-12-01 21:51:58",
+      "activityType": {
+        "typeId": 1,
+        "typeKey": "running",
+        "parentTypeId": 17,
+        "isHidden": false,
+        "usesConnectedGps": true,
+        "restricted": false,
+        "trimmable": true
+      },
+      "eventType": {
+        "typeId": 9,
+        "typeKey": "uncategorized",
+        "sortOrder": 10
+      },
+      "isFavorite": false,
+      "isPR": false,
+      "isAutoCalcCalories": false,
+      "isParent": false,
+      "distance": 3228.39990234375,
+      "duration": 1107.5980224609375,
+      "elapsedDuration": 1277.259033203125,
+      "movingDuration": 1105.1270141601562,
+      "elevationGain": 5.0,
+      "elevationLoss": 1.0,
+      "averageSpeed": 2.9149999618530273,
+      "maxSpeed": 3.2839999198913574,
+      "startLatitude": 30.009956751018763,
+      "startLongitude": -90.12390506453812,
+      "hasPolyline": true,
+      "hasImages": false,
+      "ownerId": 94834778,
+      "ownerDisplayName": "36870b91-503a-44c0-81ce-5cf4d193441d",
+      "ownerFullName": "Christopher Lindeman",
+      "ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/69d505e4-2361-4ea4-8f38-5d331b8973c6-prth.png",
+      "ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/69d505e4-2361-4ea4-8f38-5d331b8973c6-prfr.png",
+      "ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/69d505e4-2361-4ea4-8f38-5d331b8973c6-prof.png",
+      "calories": 251.0,
+      "bmrCalories": 28.0,
+      "averageHR": 146.0,
+      "maxHR": 158.0,
+      "averageRunningCadenceInStepsPerMinute": 165.875,
+      "maxRunningCadenceInStepsPerMinute": 176.0,
+      "steps": 3070,
+      "userRoles": [
+        "SCOPE_ATP_READ",
+        "SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+        "SCOPE_GCX_KID_WRITE",
+        "SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+        "SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+        "SCOPE_COMMUNITY_COURSE_WRITE",
+        "SCOPE_GCX_KID_ADMIN_READ",
+        "SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+        "SCOPE_ACTIVITY_DETECTION_READ",
+        "SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+        "SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+        "SCOPE_CONNECT_READ",
+        "SCOPE_GCX_PET_READ",
+        "SCOPE_GOLF_API_READ",
+        "SCOPE_GCX_PET_WRITE",
+        "SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+        "SCOPE_DIVE_API_WRITE",
+        "SCOPE_DI_OAUTH_2_DEVICE_WRITE",
+        "SCOPE_DIVE_API_READ",
+        "SCOPE_DI_OAUTH_2_CLIENT_READ",
+        "SCOPE_CONNECT_WRITE",
+        "SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+        "SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+        "SCOPE_MESSAGE_GENERATION_READ",
+        "SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+        "SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+        "SCOPE_GCX_PET_ADMIN_READ",
+        "SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+        "SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+        "SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+        "SCOPE_ATP_WRITE",
+        "SCOPE_GCX_KID_READ",
+        "ROLE_CONNECTUSER",
+        "ROLE_FITNESS_USER",
+        "ROLE_WELLNESS_USER",
+        "ROLE_OUTDOOR_USER",
+        "ROLE_GARMIN_USER"
+      ],
+      "privacy": {
+        "typeId": 2,
+        "typeKey": "private"
+      },
+      "userPro": false,
+      "hasVideo": false,
+      "isPurposeful": false,
+      "timeZoneId": 152,
+      "beginTimestamp": 1796161918000,
+      "sportTypeId": 1,
+      "avgPower": 358.0,
+      "maxPower": 427.0,
+      "aerobicTrainingEffect": 2.9000000953674316,
+      "anaerobicTrainingEffect": 0.0,
+      "normPower": 359.0,
+      "avgVerticalOscillation": 9.0,
+      "avgGroundContactTime": 264.1000061035156,
+      "avgStrideLength": 105.15,
+      "vO2MaxValue": 48.0,
+      "avgVerticalRatio": 8.5600004196167,
+      "deviceId": 3488870736,
+      "minElevation": -1.2000000476837158,
+      "maxElevation": 4.400000095367432,
+      "avgElevation": 1.9714543793044224,
+      "maxDoubleCadence": 176.0,
+      "isElevationCorrected": false,
+      "isDecoDive": false,
+      "summarizedDiveInfo": {
+        "summarizedDiveGases": []
+      },
+      "maxVerticalSpeed": 0.39999997615814215,
+      "manufacturer": "GARMIN",
+      "locationName": "Jefferson Parish",
+      "lapCount": 3,
+      "endLatitude": 30.009167175740004,
+      "endLongitude": -90.12574757449329,
+      "isAtpActivity": false,
+      "waterEstimated": 307.0,
+      "trainingEffectLabel": "AEROBIC_BASE",
+      "activityTrainingLoad": 51.37620544433594,
+      "minActivityLapDuration": 3.6519999504089355,
+      "aerobicTrainingEffectMessage": "MAINTAINING_AEROBIC_FITNESS_1",
+      "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+      "splitSummaries": [
+        {
+          "noOfSplits": 1,
+          "totalAscent": 0.0,
+          "duration": 4.295000076293945,
+          "splitType": "RWD_WALK",
+          "maxElevationGain": 0.0,
+          "averageElevationGain": 0.0,
+          "maxDistance": 9,
+          "maxDistanceWithPrecision": 9.34000015258789,
+          "distance": 9.34000015258789,
+          "averageSpeed": 2.174999952316284,
+          "maxSpeed": 1.2130000591278076,
+          "elevationLoss": 0.0,
+          "avgStepFrequency": 0.0
+        },
+        {
+          "noOfSplits": 1,
+          "totalAscent": 5.0,
+          "duration": 1107.5980224609375,
+          "splitType": "INTERVAL_ACTIVE",
+          "maxElevationGain": 5.0,
+          "averageElevationGain": 5.0,
+          "maxDistance": 3228,
+          "maxDistanceWithPrecision": 3228.389892578125,
+          "distance": 3228.389892578125,
+          "averageSpeed": 2.9149999618530273,
+          "maxSpeed": 3.2839999198913574,
+          "elevationLoss": 1.0,
+          "avgStepFrequency": 165.859375,
+          "avgStepLength": 1.0515,
+          "verticalRatio": 8.5600004196167,
+          "verticalOscillation": 9.0,
+          "avgGroundContactTime": 264.1000061035156
+        },
+        {
+          "noOfSplits": 2,
+          "totalAscent": 5.0,
+          "duration": 1103.2900390625,
+          "splitType": "RWD_RUN",
+          "maxElevationGain": 4.0,
+          "averageElevationGain": 3.0,
+          "maxDistance": 1830,
+          "maxDistanceWithPrecision": 1830.6600341796875,
+          "distance": 3219.06005859375,
+          "averageSpeed": 2.9179999828338623,
+          "maxSpeed": 3.2839999198913574,
+          "elevationLoss": 1.0,
+          "avgStepFrequency": 166.46875,
+          "avgStepLength": 1.0515,
+          "verticalRatio": 8.5600004196167,
+          "verticalOscillation": 9.0,
+          "avgGroundContactTime": 264.1000061035156
+        }
+      ],
+      "hasSplits": true,
+      "hasIntensityIntervals": false,
+      "isManualActivity": false,
+      "moderateIntensityMinutes": 1,
+      "vigorousIntensityMinutes": 20,
+      "avgGradeAdjustedSpeed": 2.9110000133514404,
+      "differenceBodyBattery": -6,
+      "hasHeatMap": false,
+      "fastestSplit_1000": 338.9100036621094,
+      "fastestSplit_1609": 548.9929809570312,
+      "hrTimeInZone_1": 53.0,
+      "hrTimeInZone_2": 147.999,
+      "hrTimeInZone_3": 885.901,
+      "hrTimeInZone_4": 0.0,
+      "hrTimeInZone_5": 0.0,
+      "powerTimeInZone_1": 0.0,
+      "powerTimeInZone_2": 224.988,
+      "powerTimeInZone_3": 847.91,
+      "powerTimeInZone_4": 24.004,
+      "powerTimeInZone_5": 0.0,
+      "endTimeGMT": "2026-12-01 22:13:15",
+      "qualifyingDive": false,
+      "activityUUID": "a07128bd-5b53-4879-b768-aa42946e31c5",
+      "purposeful": false,
+      "manualActivity": false,
+      "pr": false,
+      "favorite": false,
+      "autoCalcCalories": false,
+      "parent": false,
+      "decoDive": false,
+      "atpActivity": false,
+      "elevationCorrected": false,
+      "gps_points": [
+        [
+          30.009956751018763,
+          -90.12390506453812
+        ],
+        [
+          30.010054651647806,
+          -90.12402400374413
+        ],
+        [
+          30.010062865912914,
+          -90.12424847111106
+        ],
+        [
+          30.010078120976686,
+          -90.12449213303626
+        ],
+        [
+          30.01011340878904,
+          -90.12471660040319
+        ],
+        [
+          30.010051298886538,
+          -90.12483403086662
+        ],
+        [
+          30.0100290030241,
+          -90.12460436671972
+        ],
+        [
+          30.01000595279038,
+          -90.12438484467566
+        ],
+        [
+          30.00996588729322,
+          -90.12415233068168
+        ],
+        [
+          30.009956918656826,
+          -90.12394026853144
+        ],
+        [
+          30.00977586954832,
+          -90.12395678088069
+        ],
+        [
+          30.00959306024015,
+          -90.12398125603795
+        ],
+        [
+          30.009416537359357,
+          -90.12399315834045
+        ],
+        [
+          30.009230794385076,
+          -90.12398955412209
+        ],
+        [
+          30.009058881551027,
+          -90.12403565458953
+        ],
+        [
+          30.009097857400775,
+          -90.12427328154445
+        ],
+        [
+          30.009120739996433,
+          -90.12448735535145
+        ],
+        [
+          30.009138090536,
+          -90.12469648383558
+        ],
+        [
+          30.009143454954028,
+          -90.12494559399784
+        ],
+        [
+          30.009042536839843,
+          -90.12484593316913
+        ],
+        [
+          30.00902627594769,
+          -90.12458986602724
+        ],
+        [
+          30.009013703092933,
+          -90.12437302619219
+        ],
+        [
+          30.009002638980746,
+          -90.1241634786129
+        ],
+        [
+          30.008863415569067,
+          -90.12401629239321
+        ],
+        [
+          30.0086734816432,
+          -90.12402794323862
+        ],
+        [
+          30.00847307033837,
+          -90.12405971065164
+        ],
+        [
+          30.008282884955406,
+          -90.12407588772476
+        ],
+        [
+          30.008082892745733,
+          -90.12407278642058
+        ],
+        [
+          30.00804064795375,
+          -90.12425978668034
+        ],
+        [
+          30.008055064827204,
+          -90.12447779998183
+        ],
+        [
+          30.00812136568129,
+          -90.12470964342356
+        ],
+        [
+          30.008145589381456,
+          -90.12494157068431
+        ],
+        [
+          30.008036037907004,
+          -90.12500569224358
+        ],
+        [
+          30.008010137826204,
+          -90.12478273361921
+        ],
+        [
+          30.007996391505003,
+          -90.12456899508834
+        ],
+        [
+          30.007969485595822,
+          -90.12432709336281
+        ],
+        [
+          30.0079429987818,
+          -90.12411176227033
+        ],
+        [
+          30.007741581648588,
+          -90.12408502399921
+        ],
+        [
+          30.007560532540083,
+          -90.12412349693477
+        ],
+        [
+          30.007384847849607,
+          -90.12414956465364
+        ],
+        [
+          30.007173037156463,
+          -90.12415199540555
+        ],
+        [
+          30.00704579986632,
+          -90.1241996884346
+        ],
+        [
+          30.007036831229925,
+          -90.12446883134544
+        ],
+        [
+          30.007040351629257,
+          -90.12470218352973
+        ],
+        [
+          30.007097013294697,
+          -90.12491357512772
+        ],
+        [
+          30.007136156782508,
+          -90.12512446381152
+        ],
+        [
+          30.007315780967474,
+          -90.12510736472905
+        ],
+        [
+          30.007508732378483,
+          -90.12510015629232
+        ],
+        [
+          30.00769724138081,
+          -90.12507056817412
+        ],
+        [
+          30.007885498926044,
+          -90.12506771832705
+        ],
+        [
+          30.00802748836577,
+          -90.12496353127062
+        ],
+        [
+          30.00800888054073,
+          -90.1247507147491
+        ],
+        [
+          30.007989602163434,
+          -90.1245038677007
+        ],
+        [
+          30.00794693827629,
+          -90.12429758906364
+        ],
+        [
+          30.007963115349412,
+          -90.1240823417902
+        ],
+        [
+          30.00804944895208,
+          -90.12427747249603
+        ],
+        [
+          30.008067721500993,
+          -90.12449825182557
+        ],
+        [
+          30.00811541453004,
+          -90.12473923154175
+        ],
+        [
+          30.008108792826533,
+          -90.12495716102421
+        ],
+        [
+          30.008228989318013,
+          -90.1250319276005
+        ],
+        [
+          30.00844339840114,
+          -90.12499672360718
+        ],
+        [
+          30.008622016757727,
+          -90.12497585266829
+        ],
+        [
+          30.00883625820279,
+          -90.12495397590101
+        ],
+        [
+          30.00901839695871,
+          -90.12492841109633
+        ],
+        [
+          30.008982606232166,
+          -90.12470126152039
+        ],
+        [
+          30.008975062519312,
+          -90.1244877744466
+        ],
+        [
+          30.008970201015472,
+          -90.12427378445864
+        ],
+        [
+          30.008975733071566,
+          -90.12401662766933
+        ],
+        [
+          30.00905762426555,
+          -90.12415836565197
+        ],
+        [
+          30.0090966001153,
+          -90.12442449107766
+        ],
+        [
+          30.009116800501943,
+          -90.12463194318116
+        ],
+        [
+          30.009133899584413,
+          -90.12484207749367
+        ],
+        [
+          30.009244875982404,
+          -90.12494090013206
+        ],
+        [
+          30.00941528007388,
+          -90.12492958456278
+        ],
+        [
+          30.00963262282312,
+          -90.12491575442255
+        ],
+        [
+          30.00981744378805,
+          -90.12489907443523
+        ],
+        [
+          30.01000687479973,
+          -90.12488122098148
+        ],
+        [
+          30.009987261146307,
+          -90.12465801090002
+        ],
+        [
+          30.009984243661165,
+          -90.12445257045329
+        ],
+        [
+          30.0099531468004,
+          -90.12420882470906
+        ],
+        [
+          30.009932024404407,
+          -90.12399357743561
+        ],
+        [
+          30.01003964804113,
+          -90.124023668468
+        ],
+        [
+          30.01006320118904,
+          -90.12426280416548
+        ],
+        [
+          30.01008993946016,
+          -90.12447168119252
+        ],
+        [
+          30.010108463466167,
+          -90.12473805807531
+        ],
+        [
+          30.010096980258822,
+          -90.12487476691604
+        ],
+        [
+          30.010295966640115,
+          -90.12485967949033
+        ],
+        [
+          30.010505095124245,
+          -90.12484048493207
+        ],
+        [
+          30.01068513840437,
+          -90.12481567449868
+        ],
+        [
+          30.010896362364292,
+          -90.12481089681387
+        ],
+        [
+          30.01106919720769,
+          -90.12479656375945
+        ],
+        [
+          30.011050505563617,
+          -90.12455776333809
+        ],
+        [
+          30.010998956859112,
+          -90.12435014359653
+        ],
+        [
+          30.010978672653437,
+          -90.12413489632308
+        ],
+        [
+          30.01095000654459,
+          -90.12390724383295
+        ],
+        [
+          30.01107363961637,
+          -90.12387279421091
+        ],
+        [
+          30.01108679920435,
+          -90.12411360628903
+        ],
+        [
+          30.011111441999674,
+          -90.12433052994311
+        ],
+        [
+          30.011113369837403,
+          -90.1245395746082
+        ],
+        [
+          30.011128038167953,
+          -90.12477468699217
+        ],
+        [
+          30.0112949218601,
+          -90.1247642096132
+        ],
+        [
+          30.01148988492787,
+          -90.12475037947297
+        ],
+        [
+          30.011685099452734,
+          -90.1247261557728
+        ],
+        [
+          30.01186765730381,
+          -90.12472095899284
+        ],
+        [
+          30.012052142992616,
+          -90.12468223460019
+        ],
+        [
+          30.012016100808978,
+          -90.12446246109903
+        ],
+        [
+          30.011981818825006,
+          -90.12422156520188
+        ],
+        [
+          30.011991625651717,
+          -90.12401285581291
+        ],
+        [
+          30.011958181858063,
+          -90.12380833737552
+        ],
+        [
+          30.012089107185602,
+          -90.12384018860757
+        ],
+        [
+          30.01209681853652,
+          -90.12406733818352
+        ],
+        [
+          30.01213252544403,
+          -90.1243104133755
+        ],
+        [
+          30.012139230966568,
+          -90.12452205643058
+        ],
+        [
+          30.012144595384598,
+          -90.12472431175411
+        ],
+        [
+          30.012304689735174,
+          -90.124829756096
+        ],
+        [
+          30.01247115433216,
+          -90.12481232173741
+        ],
+        [
+          30.012683803215623,
+          -90.12479245662689
+        ],
+        [
+          30.012872563675046,
+          -90.12475959956646
+        ],
+        [
+          30.012985048815608,
+          -90.12488625012338
+        ],
+        [
+          30.013004830107093,
+          -90.12512488290668
+        ],
+        [
+          30.013028383255005,
+          -90.12533308938146
+        ],
+        [
+          30.013039698824286,
+          -90.12557390145957
+        ],
+        [
+          30.012977086007595,
+          -90.12574648484588
+        ],
+        [
+          30.01274859532714,
+          -90.12571807019413
+        ],
+        [
+          30.012573413550854,
+          -90.12573768384755
+        ],
+        [
+          30.01238222233951,
+          -90.1257473230362
+        ],
+        [
+          30.012174686416984,
+          -90.12577121146023
+        ],
+        [
+          30.012001767754555,
+          -90.125781185925
+        ],
+        [
+          30.011786352843046,
+          -90.12580666691065
+        ],
+        [
+          30.011595245450735,
+          -90.12581597082317
+        ],
+        [
+          30.011415956541896,
+          -90.12582116760314
+        ],
+        [
+          30.011198362335563,
+          -90.12584086507559
+        ],
+        [
+          30.011142622679472,
+          -90.1256537809968
+        ],
+        [
+          30.011138264089823,
+          -90.12542151845992
+        ],
+        [
+          30.011122254654765,
+          -90.12522085569799
+        ],
+        [
+          30.011116303503513,
+          -90.12501264922321
+        ],
+        [
+          30.011075399816036,
+          -90.125094037503
+        ],
+        [
+          30.01110104843974,
+          -90.12530232779682
+        ],
+        [
+          30.01109710894525,
+          -90.12555990368128
+        ],
+        [
+          30.01110289245844,
+          -90.1257766596973
+        ],
+        [
+          30.010969787836075,
+          -90.1258332375437
+        ],
+        [
+          30.01075311563909,
+          -90.1258422061801
+        ],
+        [
+          30.010570557788014,
+          -90.12585838325322
+        ],
+        [
+          30.010364865884185,
+          -90.12587648816407
+        ],
+        [
+          30.010168980807066,
+          -90.12590523809195
+        ],
+        [
+          30.00997276045382,
+          -90.12592191807926
+        ],
+        [
+          30.009754579514265,
+          -90.12593608349562
+        ],
+        [
+          30.009560538455844,
+          -90.12595100328326
+        ],
+        [
+          30.009357444941998,
+          -90.12597262859344
+        ],
+        [
+          30.00917974859476,
+          -90.12591353617609
         ]
       ]
     }
